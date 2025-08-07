@@ -1,0 +1,19 @@
+<!--
+ * acl.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd"> <!-- Configuration section -->
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <resource id="DS_Core::core" title="Kensium Core Configurations" sortOrder="20"/>
+            </resource>
+        </resources>
+    </acl>
+</config>

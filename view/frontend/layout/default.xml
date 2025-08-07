@@ -1,0 +1,41 @@
+<!--
+ * default.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<page xmlns:xsi="http:
+    <body>
+        <referenceBlock name="header.links">
+            <block class="Magento\Framework\View\Element\Html\Link"
+                   name="register.link.container"
+                   ifconfig="btob/website_configuration/company_active"
+                   after="-"
+                   template="Magento_Company::customer/register/link/container.phtml">
+                <block class="Magento\Company\Block\Company\Register\Link"
+                       name="register.company.link"
+                       ifconfig="company/general/allow_company_registration">
+                    <arguments>
+                        <argument name="title" xsi:type="string" translate="true">Create New Company Account</argument>
+                        <argument name="label" xsi:type="string" translate="true">Create New Company Account</argument>
+                        <argument name="path" xsi:type="string">company/account/create</argument>
+                    </arguments>
+                </block>
+            </block>
+        </referenceBlock>
+        <referenceBlock name="top.links">
+            <block class="Magento\Customer\Block\Account\Link" name="my-account-link">
+                <arguments>
+                    <argument name="label" xsi:type="string" translate="true">My Account</argument>
+                    <argument name="sortOrder" xsi:type="number">110</argument>
+                </arguments>
+            </block>
+            <block class="Magento\Customer\Block\Account\RegisterLink" name="register-link">
+            </block>
+        </referenceBlock>
+    </body>
+</page>

@@ -1,0 +1,26 @@
+<!--
+ * menu.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd"> <!-- Configuration section -->
+    <menu>
+        <add id="DS_Core::core" title="KENSIUM" translate="title" module="DS_Core"
+             sortOrder="10" dependsOnModule="DS_Core" resource="DS_Core::core"/>
+        <add id="DS_Core::custom" title="Custom Integration"
+             sortOrder="2"
+             module="DS_Core"
+             resource="DS_Core::custom"
+             parent="DS_Core::core"/>
+        <add id="DS_Core::erpconector" title="ERP Connector"
+             sortOrder="1"
+             module="DS_Core"
+             resource="DS_Core::erpconector"
+             parent="DS_Core::core"/>
+    </menu>
+</config>

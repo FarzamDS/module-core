@@ -1,0 +1,16 @@
+<!--
+ * system.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+    <system> <!-- Configuration section -->
+        <tab id="kensium" translate="label" sortOrder="1000">
+            <label>Kensium</label>
+        </tab>
+    </system>
+</config>
